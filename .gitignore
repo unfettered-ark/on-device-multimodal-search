@@ -1,0 +1,10 @@
+# Keep raw evaluation photos on Google Drive, not in Git
+data/eval_images/*
+!data/eval_images/.gitkeep
+
+# Ignore Colab & Python temporary artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.tflite
+*.memmap
