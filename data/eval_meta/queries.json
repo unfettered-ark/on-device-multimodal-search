@@ -2,19 +2,203 @@
   {
     "query_id": "q_01",
     "category": "object",
-    "query": "a brown dog running on grass",
-    "relevant_image_ids": ["img_0004.jpg", "img_0089.jpg"]
+    "query": "a dog",
+    "relevant_image_ids": [
+      "img_0000.jpg",
+      "img_0001.jpg",
+      "img_0005.jpg"
+    ]
   },
   {
     "query_id": "q_02",
-    "category": "attribute",
-    "query": "person wearing a red jacket in the snow",
-    "relevant_image_ids": ["img_0017.jpg"]
+    "category": "object",
+    "query": "a person riding a bicycle",
+    "relevant_image_ids": [
+      "img_0010.jpg"
+    ]
   },
   {
     "query_id": "q_03",
+    "category": "object",
+    "query": "a young boy",
+    "relevant_image_ids": [
+      "img_0002.jpg"
+    ]
+  },
+  {
+    "query_id": "q_04",
+    "category": "object",
+    "query": "a young girl",
+    "relevant_image_ids": [
+      "img_0003.jpg"
+    ]
+  },
+  {
+    "query_id": "q_05",
+    "category": "object",
+    "query": "a ball",
+    "relevant_image_ids": [
+      "img_0005.jpg"
+    ]
+  },
+  {
+    "query_id": "q_06",
+    "category": "object",
+    "query": "a white dog",
+    "relevant_image_ids": [
+      "img_0007.jpg"
+    ]
+  },
+  {
+    "query_id": "q_07",
+    "category": "object",
+    "query": "a black dog",
+    "relevant_image_ids": [
+      "img_0008.jpg"
+    ]
+  },
+  {
+    "query_id": "q_08",
+    "category": "object",
+    "query": "a brown dog",
+    "relevant_image_ids": [
+      "img_0012.jpg"
+    ]
+  },
+  {
+    "query_id": "q_09",
+    "category": "object",
+    "query": "a small child",
+    "relevant_image_ids": [
+      "img_0014.jpg"
+    ]
+  },
+  {
+    "query_id": "q_10",
+    "category": "attribute",
+    "query": "person wearing a red shirt",
+    "relevant_image_ids": [
+      "img_0015.jpg"
+    ]
+  },
+  {
+    "query_id": "q_11",
+    "category": "attribute",
+    "query": "person wearing a blue shirt",
+    "relevant_image_ids": [
+      "img_0019.jpg"
+    ]
+  },
+  {
+    "query_id": "q_12",
+    "category": "attribute",
+    "query": "two dogs together",
+    "relevant_image_ids": [
+      "img_0027.jpg"
+    ]
+  },
+  {
+    "query_id": "q_13",
+    "category": "attribute",
+    "query": "two people walking",
+    "relevant_image_ids": [
+      "img_0030.jpg"
+    ]
+  },
+  {
+    "query_id": "q_14",
+    "category": "attribute",
+    "query": "dog with a ball in its mouth",
+    "relevant_image_ids": [
+      "img_0032.jpg"
+    ]
+  },
+  {
+    "query_id": "q_15",
+    "category": "attribute",
+    "query": "person wearing white",
+    "relevant_image_ids": [
+      "img_0035.jpg"
+    ]
+  },
+  {
+    "query_id": "q_16",
+    "category": "attribute",
+    "query": "black and white dog",
+    "relevant_image_ids": [
+      "img_0037.jpg"
+    ]
+  },
+  {
+    "query_id": "q_17",
+    "category": "attribute",
+    "query": "child in a red outfit",
+    "relevant_image_ids": [
+      "img_0040.jpg"
+    ]
+  },
+  {
+    "query_id": "q_18",
     "category": "scene",
-    "query": "children playing near water at the beach",
-    "relevant_image_ids": ["img_0029.jpg", "img_0193.jpg"]
+    "query": "dog running on grass",
+    "relevant_image_ids": [
+      "img_0048.jpg"
+    ]
+  },
+  {
+    "query_id": "q_19",
+    "category": "scene",
+    "query": "playing in the water",
+    "relevant_image_ids": [
+      "img_0055.jpg"
+    ]
+  },
+  {
+    "query_id": "q_20",
+    "category": "scene",
+    "query": "playing in the snow",
+    "relevant_image_ids": [
+      "img_0060.jpg"
+    ]
+  },
+  {
+    "query_id": "q_21",
+    "category": "scene",
+    "query": "people at the beach",
+    "relevant_image_ids": [
+      "img_0065.jpg"
+    ]
+  },
+  {
+    "query_id": "q_22",
+    "category": "scene",
+    "query": "dog jumping in the air",
+    "relevant_image_ids": [
+      "img_0067.jpg"
+    ]
+  },
+  {
+    "query_id": "q_23",
+    "category": "scene",
+    "query": "children playing outdoors",
+    "relevant_image_ids": [
+      "img_0070.jpg"
+    ]
+  },
+  {
+    "query_id": "q_24",
+    "category": "scene",
+    "query": "person walking along a path",
+    "relevant_image_ids": [
+      "img_0075.jpg"
+    ]
+  },
+  {
+    "query_id": "q_25",
+    "category": "scene",
+    "query": "dog swimming in water",
+    "relevant_image_ids": [
+      "img_0086.jpg"
+    ]
   }
 ]
